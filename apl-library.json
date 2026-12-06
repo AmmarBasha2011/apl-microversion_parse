@@ -1,0 +1,20 @@
+{
+  "name": "microversion_parse",
+  "package": "microversion_parse",
+  "version": "1.0.0",
+  "title": "مكتبة microversion_parse — مكتبة microversion_parse للغة APL للغة APL",
+  "description": "مكتبة microversion_parse للغة APL. كلمات عربية للغة APL تلف حزمة microversion_parse.",
+  "entry": "microversion_parse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "microversion_parse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "microversion_parse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-microversion_parse"
+}
