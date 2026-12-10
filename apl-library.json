@@ -3,7 +3,7 @@
  "package": "microversion_parse",
  "version": "1.0.0",
  "title": "مكتبة microversion_parse للغة APL",
- "description": "مكتبة microversion_parse للغة APL. كلمات عربية للغة APL تلف حزمة microversion_parse.",
+ "description": "تحليل ترويسات إصدارات OpenStack الدقيقة بأسماء عربية: قراءة الأرقام وفحصها.",
  "entry": "microversion_parse_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
