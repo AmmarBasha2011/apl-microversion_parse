@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة microversion_parse للغة APL
 
 مكتبة microversion_parse للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `microversion_parse`.
